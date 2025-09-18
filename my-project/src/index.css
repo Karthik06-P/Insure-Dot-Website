@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.nav-link {
+  @apply hover:bg-green-300 px-3 py-2 rounded-lg ;
+}
+.nav-link-mob {
+  @apply hover:bg-white px-3 py-2 rounded-lg;
+}
+.texthover{
+  @apply hover:underline hover:text-sky-600 inline-block transition-transform duration-300 hover:translate-x-2
+}
+.footersub{
+  @apply font-semibold text-black font-head
+}
+.socialmediaiconstylefooter{
+  @apply text-4xl border-2 rounded-full p-2 border-gray-700
+}
+.pro a,h2{
+  @apply mt-3;
+}
+body{
+text-transform: capitalize;
+}
